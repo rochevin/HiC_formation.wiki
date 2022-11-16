@@ -1,0 +1,9 @@
+---
+title: "Studying 3D DNA conformation with __Hi-C__."
+output: github_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
