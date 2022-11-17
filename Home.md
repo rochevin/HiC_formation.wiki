@@ -30,7 +30,7 @@ dependencies.
   - Download `juicertools`
     [here](https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.22.01.jar)
   - Download java with conda :
-    `conda create --name java-jdk java-jdk=8.0.112 -c conda-forge`
+    `conda create --name java-jdk java-jdk=8.0.112 -c conda-forge -c bioconda`
 
 For
 [`fanc`](https://vaquerizaslab.github.io/fanc/getting_started.html#installation),
